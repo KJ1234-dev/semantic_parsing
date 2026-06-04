@@ -1,0 +1,7 @@
+transformers
+datasets
+torch
+google-generativeai
+sentence-transformers
+gradio
+pydantic
